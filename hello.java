@@ -3,4 +3,8 @@ class hello {
         System.out.println("Hello Kraybin!!");
         System.out.println("Welcome to the Academy");
     }
+
+    public static void greeting(){
+        System.out.println("Welcome class!!!");
+    }
 }
